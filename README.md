@@ -35,7 +35,7 @@ Set up your Environment
 
 For **`macOS`** :
 ```BASH
-pyenv local 3.11.3
+pyenv local 3.12.7
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
@@ -47,7 +47,7 @@ For **`WindowsOS`** :
 open `PowerShell` CLI as an administrator :
 
 ```Bash
-pyenv local 3.11.3
+pyenv local 3.12.7
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
@@ -56,7 +56,7 @@ pip install jupyterlab
 
 open `Git-Bash` CLI as an administrator :
 ```
-pyenv local 3.11.3
+pyenv local 3.12.7
 python -m venv .venv
 source .venv/Scripts/activate
 python -m pip install --upgrade pip
